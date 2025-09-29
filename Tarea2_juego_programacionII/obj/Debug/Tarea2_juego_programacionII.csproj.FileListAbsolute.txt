@@ -1,0 +1,8 @@
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\bin\Debug\Tarea2_juego_programacionII.exe.config
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\bin\Debug\Tarea2_juego_programacionII.exe
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\bin\Debug\Tarea2_juego_programacionII.pdb
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\obj\Debug\Tarea2_juego_programacionII.csproj.AssemblyReference.cache
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\obj\Debug\Tarea2_juego_programacionII.csproj.CoreCompileInputs.cache
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\obj\Debug\Tarea2_juego_programacionII.exe
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\obj\Debug\Tarea2_juego_programacionII.pdb
+C:\Users\linsy\OneDrive\Documents\Q3-2025\Progra II\Tarea2_juego_programacionII\Tarea2_juego_programacionII\obj\Debug\Tarea2_juego_programacionII.exe.config

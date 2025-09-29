@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\linsy\\OneDrive\\Documents\\Q3-2025\\Progra II\\Tarea2_juego_programacionII\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A75123E7-49F8-4A55-8B53-B448EC3ED26C}|Tarea2_juego_programacionII\\Tarea2_juego_programacionII.csproj|c:\\users\\linsy\\onedrive\\documents\\q3-2025\\progra ii\\tarea2_juego_programacionii\\tarea2_juego_programacionii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A75123E7-49F8-4A55-8B53-B448EC3ED26C}|Tarea2_juego_programacionII\\Tarea2_juego_programacionII.csproj|solutionrelative:tarea2_juego_programacionii\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\linsy\\OneDrive\\Documents\\Q3-2025\\Progra II\\Tarea2_juego_programacionII\\Tarea2_juego_programacionII\\Program.cs",
+              "RelativeDocumentMoniker": "Tarea2_juego_programacionII\\Program.cs",
+              "ToolTip": "C:\\Users\\linsy\\OneDrive\\Documents\\Q3-2025\\Progra II\\Tarea2_juego_programacionII\\Tarea2_juego_programacionII\\Program.cs*",
+              "RelativeToolTip": "Tarea2_juego_programacionII\\Program.cs*",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAQwHwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T03:54:07.069Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
